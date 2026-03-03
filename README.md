@@ -4,6 +4,11 @@
 🧠 AI Systems Designer | Product-Oriented Technologist  
 📍 Philippines  
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/diana-baduya-731789280/">
+    <img src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>
+</p>
 ---
 
 ## About Me
@@ -102,5 +107,3 @@ I believe impactful AI systems are built through:
 
 ---
 
-📫 Let's connect:
-[LinkedIn Link]
